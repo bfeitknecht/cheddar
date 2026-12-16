@@ -7,7 +7,7 @@ Set up a new Apple Silicon Mac for development, with Homebrew.
 Open the Terminal app and paste:
 
 ```sh
-/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/bfeitknecht/cheddar/main/install.sh)"
+/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/bfeitknecht/cheddar/master/install.sh)"
 ```
 
 Type your Mac password when it asks. Have your GitHub login ready for Tailscale at the end.

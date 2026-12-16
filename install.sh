@@ -2,7 +2,7 @@
 # cheddar: set up a new Mac with Homebrew. Bash 3.2 (the macOS /bin/bash) is enough.
 #
 # Run:
-#   /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/bfeitknecht/cheddar/main/install.sh)"
+#   /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/bfeitknecht/cheddar/master/install.sh)"
 #
 # Safe to run again: every step checks first and skips what is done.
 # Changed files are moved to <file>.backup-<date> before the new file goes in.

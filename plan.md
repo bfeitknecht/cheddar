@@ -9,7 +9,7 @@ for `sudo`, and screenshots to the clipboard.
 ## How the friend runs it
 
 ```sh
-/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/<you>/cheddar/main/install.sh)"
+/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/bfeitknecht/cheddar/master/install.sh)"
 ```
 
 This is the same pattern Homebrew uses:
