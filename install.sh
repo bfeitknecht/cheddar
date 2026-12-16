@@ -280,6 +280,8 @@ shell_config() {
 # cheddar: login shells. Homebrew first, then your own programs.
 eval "$(/opt/homebrew/bin/brew shellenv)"
 export PATH="$HOME/.local/bin:$BUN_INSTALL/bin:$PATH"
+# OrbStack writes this line to ~/.zprofile, which zsh skips because ZDOTDIR is set
+source ~/.orbstack/shell/init.zsh 2>/dev/null || :
 EOF
 	put "$XDG_CONFIG_HOME/zsh/.zimrc" <<'EOF'
 # cheddar: Zim modules. After a change, open a new shell.
