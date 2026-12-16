@@ -1,0 +1,28 @@
+# cheddar
+
+- homebrew
+  - zed
+  - ghostty
+  - tailscale
+  - zsh, zimfw (for fish like QoL experience)
+  - lazyvim
+  - zoxide
+  - television
+  - btm
+  - rg
+  - dust
+  - fd
+  - tldr
+  - direnv?
+  - ollama
+  - opencode
+  - mise?
+  - just?
+  - bun
+  - uv
+  - browser (chrome?)
+  - sill
+  - vorssaint?
+  - raymarch?
+  - claude code
+  - gh
