@@ -19,7 +19,7 @@ The script tells you each step and each command. It is safe to run again.
 2. Installs the apps and tools in `~/.config/homebrew/Brewfile`:
    Ghostty, Zed, Tailscale, OrbStack, Vorssaint, Proton Mail, Proton Pass;
    zsh, bash, git, gh, delta, Neovim (LazyVim), uv, bun, ripgrep, fd, eza, bat,
-   and more.
+   Claude Code, OpenCode, and more.
 3. Makes Homebrew zsh your login shell, with Zim, starship, zoxide, direnv and
    television.
 4. Writes the configs to `~/.config` (XDG), so your home folder stays clean.

@@ -111,6 +111,7 @@ All names checked against Homebrew on 2026-12-16.
 | `uv`              | Python versions and packages.                |
 | `bun`             | JavaScript and TypeScript runtime and packages. `BUN_INSTALL` in `~/.local/share/bun`. |
 | `shellcheck`      |                                              |
+| `opencode`        | AI coding agent (terminal).                  |
 
 **Casks**
 
@@ -123,6 +124,7 @@ All names checked against Homebrew on 2026-12-16.
 | `vorssaint`                     | Menu bar stats and clipboard history.                    |
 | `proton-mail`                   |                                                          |
 | `proton-pass`                   |                                                          |
+| `claude-code`                   | AI coding agent (terminal).                              |
 | `font-jetbrains-mono-nerd-font` | For Ghostty, Zed and LazyVim icons.                      |
 
 ## Shell config (`~/.config/zsh/.zshrc`)

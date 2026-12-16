@@ -238,6 +238,10 @@ brew "shellcheck"
 brew "uv"
 brew "bun"
 
+# AI coding agents (rules: ~/.config/agents/AGENTS.md)
+brew "opencode"
+cask "claude-code"
+
 # apps
 cask "ghostty"
 cask "zed"
@@ -517,6 +521,8 @@ ${BOLD}Do these steps by hand:${RESET}
   4. Ghostty is your terminal from now on. Close this window, use Ghostty.
   5. In Ghostty, run: gh auth login   (GitHub.com, HTTPS, log in with a browser)
   6. Run: nvim   (LazyVim; press 'q' on its start screen to leave the plugin view)
+  7. AI agents: run 'claude' (Claude Code) or 'opencode' once and log in.
+     Both read the rules in ~/.config/agents/AGENTS.md.
 
 ${BOLD}Later:${RESET}
 
