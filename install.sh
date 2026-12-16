@@ -550,7 +550,15 @@ main() {
 }
 
 mkdir -p "$LOG_DIR"
-if ! main 2>&1 | tee -a "$LOG"; then
+# no 'if main | tee': bash ignores set -e in a condition, so a failed step would not stop main
+set +e
+(
+	set -e
+	main
+) 2>&1 | tee -a "$LOG"
+status=${PIPESTATUS[0]}
+set -e
+if [ "$status" -ne 0 ]; then
 	printf '\n%sThe setup stopped with an error. See the messages above.%s\n' "$RED" "$RESET"
 	printf 'Log: %s\n' "$LOG"
 	printf 'Fix the problem (or send the log to whoever helps you), then run the same command again.\n'
