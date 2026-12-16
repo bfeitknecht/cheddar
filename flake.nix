@@ -6,22 +6,38 @@
   outputs =
     { nixpkgs, ... }:
     let
-      system = "aarch64-darwin";
-      pkgs = import nixpkgs {
-        inherit system;
-        # tart: Fair Source licence, free to use for this test VM
-        config.allowUnfreePredicate = pkg: nixpkgs.lib.getName pkg == "tart";
-      };
+      systems = [
+        "aarch64-darwin"
+        "x86_64-linux"
+        "aarch64-linux"
+      ];
+      shell =
+        system:
+        let
+          pkgs = import nixpkgs {
+            inherit system;
+            # tart: Fair Source licence, free to use for the test VM
+            config.allowUnfreePredicate = pkg: nixpkgs.lib.getName pkg == "tart";
+          };
+        in
+        pkgs.mkShellNoCC {
+          packages =
+            with pkgs;
+            [
+              shellcheck
+              shfmt
+              nixfmt
+            ]
+            # the macOS test VM runs only on a Mac
+            ++ lib.optionals stdenv.hostPlatform.isDarwin [
+              tart
+              sshpass
+            ];
+        };
     in
     {
-      devShells.${system}.default = pkgs.mkShellNoCC {
-        packages = with pkgs; [
-          shellcheck
-          shfmt
-          nixfmt
-          tart
-          sshpass
-        ];
-      };
+      devShells = nixpkgs.lib.genAttrs systems (system: {
+        default = shell system;
+      });
     };
 }
